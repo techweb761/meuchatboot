@@ -1,0 +1,9 @@
+{
+  "name": "Assistente Virtual Gemini PT-BR",
+  "description": "Um chatbot avançado em português que interage com recursos do seu dispositivo usando Function Calling do Gemini.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ]
+}
